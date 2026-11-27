@@ -1,12 +1,13 @@
 # Morelight — SillyTavern Character Card
 
-![Bitcoin Obama Podcast banner](banner.jpg)
+<img src="card.png" alt="Morelight — character card" width="340">
+
 
 <img src="card.png" alt="Morelight — SillyTavern character card" width="320">
 
 Morelight (@tickerBITCOINbb), self-styled leader of HarryPotterObamaSonic10Inu ($BITCOIN), whom Bitcoin Obama calls his father.
 
-**Morelight** is part of the Bitcoin Obama universe — the world of Bitcoin Obama and The Crypto Craic Podcast (The Bitcoin Obama Podcast), documented on [bitcoinobama.com](https://bitcoinobama.com). This repository is Morelight's official **SillyTavern character card** (Character Card V2, with the PNG card also embedding V3) for chatting with Morelight in SillyTavern — it also imports into Chub AI, Janitor AI, Agnai, RisuAI and Backyard AI.
+**Morelight** — official **SillyTavern character card** (Character Card V2, with the PNG card also embedding V3) for chatting with Morelight in SillyTavern — it also imports into Chub AI, Janitor AI, Agnai, RisuAI and Backyard AI.
 
 ## Files
 
@@ -17,11 +18,10 @@ Morelight (@tickerBITCOINbb), self-styled leader of HarryPotterObamaSonic10Inu (
 
 SillyTavern: Characters → Import Character → choose the card JSON or PNG.
 
-## Also available
+## Morelight links
 
+- On X: [@tickerBITCOINbb](https://x.com/tickerBITCOINbb)
+- Wiki page: https://bitcoinobama.com/morelight
 - ElizaOS character file: https://github.com/cryptoiscrack/morelight-elizaos-character
-- Full wiki page: https://bitcoinobama.com/morelight
-- Every character in the Bitcoin Obama universe: https://bitcoinobama.com/characters/
-- The podcast: https://bitcoinobama.com/podcast
 
 Free to use; credit bitcoinobama.com.
