@@ -3,7 +3,6 @@
 <img src="card.png" alt="Morelight — character card" width="340">
 
 
-<img src="card.png" alt="Morelight — SillyTavern character card" width="320">
 
 Morelight (@tickerBITCOINbb), self-styled leader of HarryPotterObamaSonic10Inu ($BITCOIN), whom Bitcoin Obama calls his father.
 
